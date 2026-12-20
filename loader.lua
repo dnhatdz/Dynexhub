@@ -22,7 +22,7 @@ local BloxFruitsIds = {
     [100117331123089] = true,
 }
 if CreatorId == 4372130 or BloxFruitsIds[PlaceId] then
-    loadstring(game:HttpGet("https://dynexprotector.anti-raw-web.workers.dev/raw/mainbf"))()
+    loadstring(game:HttpGet("https://performed-habitat-remark-elect.trycloudflare.com/raw/mainbf"))()
 elseif CreatorId == 32032540 or GameId == 8342498724 or PlaceId == 98502499119821 then
     loadstring(game:HttpGet("https://performed-habitat-remark-elect.trycloudflare.com/raw/hwf-premium"))()
 else
